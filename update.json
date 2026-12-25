@@ -1,0 +1,10 @@
+{
+  "versionCode": 87,
+  "versionName": "8.10.8",
+  "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.8.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.8.apk",
+  "size": 2381174,
+  "minSdk": 21,
+  "targetSdk": 34,
+  "force": false,
+  "notes": "更新通道换到新仓库，检查更新不再走不通的地址。\n错题本点「查看解析」不再被甩回页首；「再显示 20 条」直接跳到新出现的第 21 条。\n错题本序号改成整张清单连续编号，不再出现两个「第 1 题」。\n答对的题不再把同一句答案念两遍。\n上一版：换题后焦点落在题干、交卷缺题自动翻到那道题、弹层按钮有明确选中状态。"
+}
