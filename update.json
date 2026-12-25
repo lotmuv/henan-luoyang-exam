@@ -1,10 +1,10 @@
 {
- "versionCode": 90,
- "versionName": "8.10.11",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.11.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.11.apk",
+ "versionCode": 91,
+ "versionName": "8.10.12",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.10.12.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.10.12.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.12.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.12.apk",
  "size": 2381174,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "读屏体验再优化：设置弹层会念成对话框，考试题号会念第几题、答没答、是不是当前题，交卷结果页得分与四个统计整体播报，题号进度改成第几题共几题。"
+ "notes": "下载慢的问题修好了：原来第二三个地址指向一个只有 14KB/s 的镜像，现在换成快的，还会自动跳过卡住的源。\n从下载界面返回再点检查更新，不会再报连不上服务器，会直接用刚才查到的结果。\n检查更新的等待时间从 5 秒放宽到 12 秒，回到前台网络刚恢复时也不会误判失败。"
 }
