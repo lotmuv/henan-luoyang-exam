@@ -1,10 +1,10 @@
 {
- "versionCode": 94,
- "versionName": "8.11.7",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.7.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.7.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.7.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.7.apk",
- "size": 2794870,
+ "versionCode": 110,
+ "versionName": "8.11.15",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.15.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.15.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.15.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.15.apk",
+ "size": 2852214,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "语文答错解析单独重做：讲清正解、指出错项为什么不对，并写明出处《篇名》、第几段原文、所属章节小节\n修掉语文题解析里冒出中医、解剖教材内容的串科问题\n修掉语文结果页、错题本“所属”后面空白只剩句号的显示问题\n结果页与错题本里的语文题补上小节名，定位更细\n语文解析去掉重复朗读的第二次“解析”，读屏少读一遍"
+ "notes": "语文新增判断题和填空题两种答题方式（选择 72%、判断 10%、填空 18%），填空按标准答案比对，标点空格不影响判分\n中医、人体、综合三科保持纯选择题（单选+多选），不再出判断题和填空题\n修掉单选题正确答案老是挤在 C、D 位的问题，现在一卷里 A/B/C/D 各占约四分之一\n修掉小卷（50 题）为了凑判断题把困难题砍光的问题，难度回到 基础 60%、考点 25%、困难 15%\n模拟考试不再出现填空题，语文 20 题按 120 分卷计分\n语文答错解析照旧给正解、错项原因、出处《篇名》与所属章节小节"
 }
