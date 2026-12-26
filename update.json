@@ -1,10 +1,10 @@
 {
- "versionCode": 110,
- "versionName": "8.11.15",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.15.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.15.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.15.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.15.apk",
+ "versionCode": 111,
+ "versionName": "8.11.16",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.16.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.16.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.16.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.16.apk",
  "size": 2852214,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "语文新增判断题和填空题两种答题方式（选择 72%、判断 10%、填空 18%），填空按标准答案比对，标点空格不影响判分\n中医、人体、综合三科保持纯选择题（单选+多选），不再出判断题和填空题\n修掉单选题正确答案老是挤在 C、D 位的问题，现在一卷里 A/B/C/D 各占约四分之一\n修掉小卷（50 题）为了凑判断题把困难题砍光的问题，难度回到 基础 60%、考点 25%、困难 15%\n模拟考试不再出现填空题，语文 20 题按 120 分卷计分\n语文答错解析照旧给正解、错项原因、出处《篇名》与所属章节小节"
+ "notes": "语文大纲里的「问 AI」改成独立界面：标题就是「语文问答」，不再挂主界面底部那四个菜单，返回直接回语文大纲（从篇目原文进来的还回那篇原文）\n主页右下角第四个 AI 菜单单独一套：有出题设置和底部导航，返回回到刷题首页，不会再和语文问答串在一起\n两处 AI 互不影响：在语文问答里不会再滑到主页 AI，退出后科目也回到原来那一科"
 }
