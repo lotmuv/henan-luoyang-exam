@@ -1,10 +1,10 @@
 {
- "versionCode": 92,
- "versionName": "8.11.4",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.4.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.4.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.4.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.4.apk",
- "size": 2762102,
+ "versionCode": 93,
+ "versionName": "8.11.5",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.5.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.5.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.5.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.5.apk",
+ "size": 2790774,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "新增语文复习大纲：5 大板块 21 个小节、1093 道题、56 篇重点篇目可看整篇原文和作者背景\n语文题按小节分开练，每节都能单独开练和看解析\n语文模拟考可选 100 分或 120 分，20/50/100 题都平均分配分值\n从复习页返回首页不会再出现科目空掉、点章节练习是空页\n考试倒计时切后台不再白送时间\n点更新、下载不再卡住不换源"
+ "notes": "语文题库加到 1276 道，新增 183 道阅读鉴赏、诗歌鉴赏、文言翻译和写作题\n试卷难度按基础 30%、中等 40%、难 30% 配，50 题、100 题都不会全是简单题\n整卷改成由易到难：前段基础题，中段考点题，后段大题\n每个知识小节都至少有几道难题，单练一节也不会整节都简单\n答案位置打散，不会一看就是第一个选项"
 }
