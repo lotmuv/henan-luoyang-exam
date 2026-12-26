@@ -1,10 +1,10 @@
 {
- "versionCode": 111,
- "versionName": "8.11.16",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.16.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.16.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.16.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.16.apk",
+ "versionCode": 112,
+ "versionName": "8.11.17",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.17.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.17.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.17.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.17.apk",
  "size": 2852214,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "语文大纲里的「问 AI」改成独立界面：标题就是「语文问答」，不再挂主界面底部那四个菜单，返回直接回语文大纲（从篇目原文进来的还回那篇原文）\n主页右下角第四个 AI 菜单单独一套：有出题设置和底部导航，返回回到刷题首页，不会再和语文问答串在一起\n两处 AI 互不影响：在语文问答里不会再滑到主页 AI，退出后科目也回到原来那一科"
+ "notes": "中医基础理论、实用人体学的大纲页也加了「问 AI」，跟语文一样是独立界面：标题写「中医问答」「人体问答」，底部不再出现主界面那四个菜单\n这些独立问答里的返回直接回本科重点大纲，按系统返回键、滑动返回都一样；语文问答照旧回语文大纲（篇目里进去的回那篇原文）\n主页右下角第四个 AI 菜单仍是自己一套，三处 AI 互不影响"
 }
