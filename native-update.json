@@ -1,10 +1,10 @@
 {
- "versionCode": 6,
- "versionName": "0.5.0",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.5.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.0.apk",
+ "versionCode": 7,
+ "versionName": "0.5.1",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.5.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.1.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.1.apk",
  "size": 1262969,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "新增错题本、我的收藏和本机做题记录：答错自动入错题本，重做答对后移出；答题页可收藏题目；首页显示各科已练题数与当前科目错题、收藏数量。记录仅保存在内测版，不影响正式版。"
+ "notes": "按网页版样式强化首页版本与更新入口：版本号和检查更新合并为独立白色卡片，按钮更明显；更新弹窗显示当前/最新版本、更新内容和覆盖安装保留记录提示；检查失败时可直接重试。"
 }
