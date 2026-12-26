@@ -1,10 +1,10 @@
 {
- "versionCode": 10,
- "versionName": "0.8.0",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.8.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.0.apk",
- "size": 2774806,
+ "versionCode": 11,
+ "versionName": "0.8.1",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.8.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.1.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.1.apk",
+ "size": 2778902,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "复习教材升级为电子书阅读框架：章封面与小节分页、上下页、全书目录、关键词搜索定位、黑底白字/白底黑字切换，并按书自动恢复阅读页码；重点大纲新增独立大纲题库2517题，支持章节练习和随机抽题，不混入原有主题库。"
+ "notes": "v0.8.1体验修复：教材阅读器新增字号调节和页内阅读位置记忆；语文篇目支持按标题、作者、背景和考点搜索；语文背景、考点及大纲长内容拆成多个读屏段落；首页返回后保持滚动位置；模拟考试和练习的少选半分成绩保留一位小数。"
 }
