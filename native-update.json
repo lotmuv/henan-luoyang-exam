@@ -1,10 +1,10 @@
 {
- "versionCode": 8,
- "versionName": "0.6.0",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.6.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.6.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.6.0.apk",
- "size": 2021002,
+ "versionCode": 9,
+ "versionName": "0.7.0",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.7.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.7.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.7.0.apk",
+ "size": 2197196,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "大版本更新：复习页接入《中医基础理论》《实用人体学》两本教材，可按章、节逐段阅读；重点大纲接入中医和人体 242 个知识点，展示大纲原话与教材原文；语文大纲接入 56 篇重点篇目，含原文、注释、译文、背景和考点；学习报告接入本机累计数据，显示已练、作答次数、正确率、错题收藏和章节表现。"
+ "notes": "继续补齐刷题主流程：新增模拟考试设置、倒计时、前后切题、交卷确认、超时自动交卷、统一判分和逐题解析；语文大纲新增1745题练习，支持章节、随机、错题、收藏和学习报告；填空题可直接输入，忽略空格标点差异；多选题少选按半分记录；学习报告新增最近考试成绩。"
 }
