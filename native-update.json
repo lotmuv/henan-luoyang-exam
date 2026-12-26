@@ -1,10 +1,10 @@
 {
- "versionCode": 9,
- "versionName": "0.7.0",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.7.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.7.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.7.0.apk",
- "size": 2197196,
+ "versionCode": 10,
+ "versionName": "0.8.0",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.8.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.0.apk",
+ "size": 2774806,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "继续补齐刷题主流程：新增模拟考试设置、倒计时、前后切题、交卷确认、超时自动交卷、统一判分和逐题解析；语文大纲新增1745题练习，支持章节、随机、错题、收藏和学习报告；填空题可直接输入，忽略空格标点差异；多选题少选按半分记录；学习报告新增最近考试成绩。"
+ "notes": "复习教材升级为电子书阅读框架：章封面与小节分页、上下页、全书目录、关键词搜索定位、黑底白字/白底黑字切换，并按书自动恢复阅读页码；重点大纲新增独立大纲题库2517题，支持章节练习和随机抽题，不混入原有主题库。"
 }
