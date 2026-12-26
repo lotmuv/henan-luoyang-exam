@@ -1,10 +1,10 @@
 {
- "versionCode": 113,
- "versionName": "8.11.18",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.18.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.18.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.18.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.18.apk",
- "size": 2852214,
+ "versionCode": 114,
+ "versionName": "8.11.19",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.19.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.19.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.19.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.19.apk",
+ "size": 2864502,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "修好章节练习/知识点练习会掺进别的章（甚至别的单元）的题：现在练哪一章就只出这一章的题，判断、填空不会被硬塞进来\n修好语文知识点题卡把判断题标成单选、填空题也画成四个选项的问题：判断题显示错误/正确两项，填空题直接给参考答案\n章节卡片的题型统计改成按单选、多选、判断、填空实数统计，语文第二章现在写「单选 261 · 判断 120」\n知识点详情里点「让 AI 讲一遍」现在是独立界面，返回回到刚才那条知识点，不再跑回主页"
+ "notes": "全身体检后修的 5 处：①《青纱帐——甘蔗林》清掉网页残留、补完 12 节全文和注释/背景/考点 ②《喜看稻菽千重浪》《国家的儿子》《长征胜利万岁》补上写作背景、注释和常考考点 ③大纲知识点“神经系统”章号统一成第十一章 ④语文知识点页新增「名句默写·填空」直通卡，150 道填空题不用再翻章节练习 ⑤题少的 13 个知识点在详情页写明实情；另：练习结束自动播报成绩、语文篇目列表标出单元、阅读器显示全文段数"
 }
