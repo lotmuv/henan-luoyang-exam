@@ -1,10 +1,10 @@
 {
- "versionCode": 5,
- "versionName": "0.4.1",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.4.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.4.1.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.4.1.apk",
- "size": 1254777,
+ "versionCode": 6,
+ "versionName": "0.5.0",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.5.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.5.0.apk",
+ "size": 1262969,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "解析朗读分段优化：正确答案、原文、解析、考点和每个选项辨析都拆成独立段落，读屏可逐段滑动聚焦，不再一整段一次读完；段首标签加粗标色。"
+ "notes": "新增错题本、我的收藏和本机做题记录：答错自动入错题本，重做答对后移出；答题页可收藏题目；首页显示各科已练题数与当前科目错题、收藏数量。记录仅保存在内测版，不影响正式版。"
 }
