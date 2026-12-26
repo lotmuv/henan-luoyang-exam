@@ -1,10 +1,10 @@
 {
- "versionCode": 11,
- "versionName": "0.8.1",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.8.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.1.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.1.apk",
+ "versionCode": 12,
+ "versionName": "0.8.2",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.8.2.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.2.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.8.2.apk",
  "size": 2778902,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "v0.8.1体验修复：教材阅读器新增字号调节和页内阅读位置记忆；语文篇目支持按标题、作者、背景和考点搜索；语文背景、考点及大纲长内容拆成多个读屏段落；首页返回后保持滚动位置；模拟考试和练习的少选半分成绩保留一位小数。"
+ "notes": "复习页两本教材继续对齐网页版电子书：正文增加首行缩进和更舒展的阅读行距；目录自动定位当前章节，目录、搜索、字号弹窗跟随昼夜主题；搜索框自动聚焦；复习首页明确提示目录、全文搜索、昼夜切换和阅读位置记忆。"
 }
