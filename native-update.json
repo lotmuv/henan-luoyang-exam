@@ -1,0 +1,10 @@
+{
+ "versionCode": 4,
+ "versionName": "0.4.0",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.4.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.4.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.4.0.apk",
+ "size": 1254777,
+ "minSdk": 21,
+ "force": false,
+ "channel": "native-beta",
+ "notes": "原生内测自更新第一版：①刷题首页与网页版一致的四标签框架 ②章节/随机可自选题量（输入、加减、10/20/50/100/全部）③答错选项红字、正确项加深黑字 ④新增应用内更新，以后可直接在App里下载安装新版。"
+}
