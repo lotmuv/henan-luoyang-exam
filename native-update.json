@@ -1,10 +1,10 @@
 {
- "versionCode": 13,
- "versionName": "0.9.0",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.9.0.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.9.0.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.9.0.apk",
+ "versionCode": 14,
+ "versionName": "0.9.1",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.9.1.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-native-beta-v0.9.1.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-native-beta-v0.9.1.apk",
  "size": 2799382,
  "minSdk": 21,
  "force": false,
  "channel": "native-beta",
- "notes": "同步网页版学习闭环：大纲知识点详情新增配套练题和 AI 讲解；语文篇目新增上一篇、下一篇；新增原生 AI 问答、教材检索和 AI 出题内测入口。AI Key 需在接口设置中自行填写，只保存在本机；AI 回答完成后一次性显示。"
+ "notes": "AI 标签改为直接聊天界面：进入底部第四个标签即可输入问题，不再先显示科目和功能选择卡片；接口设置收在右上角，支持清空当前对话。综合提问会同时检索中医和人体教材相关段落，回答仍在生成完成后一次性显示。"
 }
