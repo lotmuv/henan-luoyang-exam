@@ -1,10 +1,10 @@
 {
- "versionCode": 91,
- "versionName": "8.10.12",
- "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.10.12.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.10.12.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.12.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.10.12.apk",
- "size": 2381174,
+ "versionCode": 92,
+ "versionName": "8.11.4",
+ "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.4.apk,https://fastly.jsdelivr.net/gh/lotmuv/henan-luoyang-exam@main/dist-exam-v8.11.4.apk,https://gh-proxy.com/https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.4.apk,https://raw.githubusercontent.com/lotmuv/henan-luoyang-exam/main/dist-exam-v8.11.4.apk",
+ "size": 2762102,
  "minSdk": 21,
  "targetSdk": 34,
  "force": false,
- "notes": "下载慢的问题修好了：原来第二三个地址指向一个只有 14KB/s 的镜像，现在换成快的，还会自动跳过卡住的源。\n从下载界面返回再点检查更新，不会再报连不上服务器，会直接用刚才查到的结果。\n检查更新的等待时间从 5 秒放宽到 12 秒，回到前台网络刚恢复时也不会误判失败。"
+ "notes": "新增语文复习大纲：5 大板块 21 个小节、1093 道题、56 篇重点篇目可看整篇原文和作者背景\n语文题按小节分开练，每节都能单独开练和看解析\n语文模拟考可选 100 分或 120 分，20/50/100 题都平均分配分值\n从复习页返回首页不会再出现科目空掉、点章节练习是空页\n考试倒计时切后台不再白送时间\n点更新、下载不再卡住不换源"
 }
